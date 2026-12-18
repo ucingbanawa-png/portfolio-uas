@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="cekLogin()">
+
+    <header class="navbar">
+        <h2>Profil Saya.</h2>
+        <nav>
+            <a href="#tentang">Tentang</a>
+            <a href="#keahlian">Keahlian</a>
+            <a href="#pendidikan">Pendidikan</a>
+            <a href="#kontak">Kontak</a>
+            <button onclick="logout()" class="tombol-login">Logout</button>
+        </nav>
+    </header>
+
+    <section class="profil" id="tentang">
+
+        <img src="images/ucing.jpeg" alt="Foto Profil">
+
+        <h1>Sanusi Syahrul</h1>
+        <h3>Mahasiswa Teknik Informatika</h3>
+
+        <p>
+            Saya adalah mahasiswa STMIK Bina Mulia yang memiliki
+            minat dalam perkembangan teknologi. Saya tertarik
+            mempelajari IoT, pembuatan website, dan AI.
+        </p>
+
+        <p><b>Asal:</b> Donggala, Sulawesi Tengah</p>
+
+    </section>
+
+    <section class="bagian" id="keahlian">
+        <h2>Keahlian dan Minat</h2>
+
+        <div class="kartu-container">
+
+            <div class="kartu">
+                <h3>Internet of Things (IoT)</h3>
+                <p>Mempelajari perangkat pintar dan sistem otomatis.</p>
+            </div>
+
+            <div class="kartu">
+                <h3>Website Development</h3>
+                <p>Membuat tampilan website dengan HTML, CSS, dan JavaScript.</p>
+            </div>
+
+            <div class="kartu">
+                <h3>Artificial Intelligence</h3>
+                <p>Mempelajari penerapan kecerdasan buatan.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bagian" id="pendidikan">
+        <h2>Pendidikan</h2>
+
+        <div class="kartu">
+            <h3>STMIK Bina Mulia</h3>
+            <p>Program Studi Teknik Informatika</p>
+            <p>Semester 7</p>
+        </div>
+    </section>
+
+    <section class="bagian" id="kontak">
+        <h2>Kontak Saya</h2>
+        <p>Email: alluuci@gmail.com</p>
+        <p>Asal: Sanusi Syahrul, Sulawesi Tengah</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sanusi Syahrul</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="halaman-login">
+
+    <div class="login-box">
+
+        <h2>Login Portofolio</h2>
+        <p>Silakan masuk untuk melihat profil lengkap saya.</p>
+
+        <form onsubmit="login(event)">
+
+            <label>Username</label>
+            <input type="text" id="username"
+                   placeholder="Masukkan username" required>
+
+            <label>Password</label>
+            <input type="password" id="password"
+                   placeholder="Masukkan password" required>
+
+            <button type="submit" class="tombol login-submit">
+                Masuk
+            </button>
+
+        </form>
+
+        <div class="info-akun">
+            <h4>Informasi Akun Demo</h4>
+            <p>Username: <b>masuk</b></p>
+            <p>Password: <b>uas12345</b></p>
+        </div>
+
+        <a href="index.html" class="kembali">Kembali ke Beranda</a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
